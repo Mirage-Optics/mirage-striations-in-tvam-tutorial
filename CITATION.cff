@@ -31,19 +31,18 @@ keywords:
   - Photopolymerization
 abstract: "Data and configuration files accompanying the manuscript 'Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing'. Includes optimized projections and Mirage VPP simulation configuration files. Running the simulations requires Mirage VPP, which will be released upon publication."
 
-# Uncomment and fill in once the paper is published:
-# preferred-citation:
-#   type: article
-#   title: "Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing"
-#   authors:
-#     - family-names: Aarab
-#       given-names: Marwan
-#     - family-names: Moonen
-#       given-names: Bo H. W.
-#     - family-names: Geers
-#       given-names: Marc G. D.
-#     - family-names: Remmers
-#       given-names: Joris J. C.
-#   journal: "..."
-#   year: 20XX
-#   doi: "10.xxxx/xxxxx"
+preferred-citation:
+  type: article
+  title: "Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing"
+  authors:
+    - family-names: Aarab
+      given-names: Marwan
+    - family-names: Moonen
+      given-names: Bo H. W.
+    - family-names: Geers
+      given-names: Marc G. D.
+    - family-names: Remmers
+      given-names: Joris J. C.
+  journal: Additive Manufacturing
+  year: 2026
+  doi: "10.1016/j.addma.2026.105468"
