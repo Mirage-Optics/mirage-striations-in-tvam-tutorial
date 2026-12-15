@@ -13,7 +13,7 @@ If you use Mirage VPP in academic work, please provide attribution and cite the 
 
 This dataset: [![Dataset doi](https://img.shields.io/badge/DOI-10.5281/zenodo.23060992-9E4394)](https://doi.org/10.5281/zenodo.23060992) 
 
-TVAM simulation `placeholder until publication`: [![Article doi](https://img.shields.io/badge/DOI-10.xxxx/xxxx-9E4394)]()
+TVAM simulation: [![Article doi](https://img.shields.io/badge/DOI-10.1016/j.addma.2026.105468-9E4394)](https://doi.org/10.1016/j.addma.2026.105468)
 
 Physics engine: [![Optics Express paper](https://img.shields.io/badge/DOI-10.1364/OE.582633-9E4394)](https://doi.org/10.1364/OE.582633)
 
